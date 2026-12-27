@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:58:12.414Z",
+  "generatedAt": "2026-12-27T07:58:48.233Z",
   "license": "数据来自公开开奖渠道，仅供学习、研究与技术娱乐使用，不构成任何投注建议。",
   "games": [
     {
@@ -46,21 +46,21 @@
         "redMax": 35,
         "blueMax": 12
       },
-      "count": 2965,
+      "count": 2966,
       "firstDraw": {
         "issue": "07001",
         "date": "2007-05-30"
       },
       "lastDraw": {
-        "issue": "26147",
-        "date": "2026-12-23"
+        "issue": "26148",
+        "date": "2026-12-26"
       },
       "zip": "datasets/china/dlt.zip",
-      "bytes": 65785,
+      "bytes": 65807,
       "source": "datachart.500.com",
       "status": "ok",
-      "dataHash": "39d579dcff5d62b2735f468ae4defdcd1e65f4516f9e1480d792cdaa7f03cd8d",
-      "updatedAt": "2026-12-24T08:03:07.884Z"
+      "dataHash": "c707bf1844c3c1a835d75a46d62a7acd966326bf95f768486d3b4f9a4f0ef15f",
+      "updatedAt": "2026-12-27T07:58:48.233Z"
     },
     {
       "id": "qlc",
@@ -141,21 +141,21 @@
         "redMin": 0,
         "positional": true
       },
-      "count": 7820,
+      "count": 7821,
       "firstDraw": {
         "issue": "04001",
         "date": "2004-11-14"
       },
       "lastDraw": {
-        "issue": "26345",
-        "date": "2026-12-25"
+        "issue": "26346",
+        "date": "2026-12-26"
       },
       "zip": "datasets/china/pls.zip",
-      "bytes": 108658,
+      "bytes": 108664,
       "source": "datachart.500.com",
       "status": "ok",
-      "dataHash": "878681cdcb1e532fbe7c39ef95136222cfc5bb8d0b4decad6a67ff98a757f21e",
-      "updatedAt": "2026-12-26T07:58:12.414Z"
+      "dataHash": "ed2ff4d0233776afc751984b51003bb53f1cde67584516fad12f09e525afd5df",
+      "updatedAt": "2026-12-27T07:58:48.233Z"
     },
     {
       "id": "plw",
@@ -173,21 +173,21 @@
         "redMin": 0,
         "positional": true
       },
-      "count": 7818,
+      "count": 7819,
       "firstDraw": {
         "issue": "04001",
         "date": "2004-11-14"
       },
       "lastDraw": {
-        "issue": "26345",
-        "date": "2026-12-25"
+        "issue": "26346",
+        "date": "2026-12-26"
       },
       "zip": "datasets/china/plw.zip",
-      "bytes": 130975,
+      "bytes": 130994,
       "source": "datachart.500.com",
       "status": "ok",
-      "dataHash": "091c77a52c0ef7674ca1f5a7c4877eb72025c117690a85f3f45bad67924fd8b1",
-      "updatedAt": "2026-12-26T07:58:12.414Z"
+      "dataHash": "b8f7b31950cc1b9f2c75d021fff3b02afaa8cd411addd92b169583f11e5806a6",
+      "updatedAt": "2026-12-27T07:58:48.233Z"
     },
     {
       "id": "sd",
@@ -205,21 +205,21 @@
         "redMin": 0,
         "positional": true
       },
-      "count": 7852,
+      "count": 7853,
       "firstDraw": {
         "issue": "2004001",
         "date": "2004-10-18"
       },
       "lastDraw": {
-        "issue": "2026345",
-        "date": "2026-12-25"
+        "issue": "2026346",
+        "date": "2026-12-26"
       },
       "zip": "datasets/china/sd.zip",
-      "bytes": 109825,
+      "bytes": 109844,
       "source": "datachart.500.com",
       "status": "ok",
-      "dataHash": "ec856be5eea93a63f3c6de709223ed48f8c0277deb6ee208a58e6ca09da34416",
-      "updatedAt": "2026-12-26T07:58:12.414Z"
+      "dataHash": "41d2facab775d516c219f141d4a1e820fab167b1e6b303313918c5c667320cfe",
+      "updatedAt": "2026-12-27T07:58:48.233Z"
     },
     {
       "id": "kl8",
@@ -237,19 +237,19 @@
       },
       "count": 30,
       "firstDraw": {
-        "issue": "2026316",
+        "issue": "2026317",
         "date": ""
       },
       "lastDraw": {
-        "issue": "2026345",
+        "issue": "2026346",
         "date": ""
       },
       "zip": "datasets/china/kl8.zip",
-      "bytes": 2315,
+      "bytes": 2322,
       "source": "datachart.500.com",
       "status": "ok",
-      "dataHash": "ec7b7d0154e553e9275c1f706ebf4334a78b1b039c1b3b7f11605a6e18f8037a",
-      "updatedAt": "2026-12-26T07:58:12.414Z"
+      "dataHash": "31cfeb37293f692fe55597f368280d5d603f8d1f9483a9262348179a5f03aaad",
+      "updatedAt": "2026-12-27T07:58:48.233Z"
     },
     {
       "id": "us_powerball",
