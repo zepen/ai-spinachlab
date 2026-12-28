@@ -119,9 +119,9 @@ unzip ssq.zip -d ssq
 
 Data is updated regularly; download the latest version whenever needed.
 
-### 3. Geek Local MCP (Coming Soon)
+### 3. Geek Local MCP (Launched)
 
-Geek is under development. It will provide a local MCP service so these datasets can be used directly by AI Agents. Integration details will be announced at launch; see the [main README](../README.en.md).
+Geek is now available as a local MCP service that connects the site datasets to AI agents such as Claude Code, Codex, WorkBuddy, and DeepSeek Harness. Activate Geek and create an API key in User Center → Geek, then follow the site install prompt; see the [main README](../README.en.md) and [Geek MCP guide](https://www.ai-spinachlab.com/docs/geek).
 
 ## Data Sources
 

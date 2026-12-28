@@ -34,6 +34,7 @@
 - 股票行情
 - 加密货币
 - 足球比赛
+- 篮球比赛（NBA）
 - 通用单变量 / 多变量时间序列
 - 自定义 CSV / JSON 数据集
 
@@ -44,16 +45,17 @@
 - 可视化评估：loss 曲线、误差指标、概率分布、回测报告
 - 支持回归、方向预测、多步预测与涨跌 / 号码预测
 - 支持上传自己的 CSV / JSON 数据集，自动识别数据结构
-- **专业版内置彩票/股票/加密货币数据集**
-- **极客版（即将开放）**：未来将通过本地 MCP 服务，把数据、训练、预测与回测接入你的 AI Agent
+- **专业版内置全球彩票数据集、股票、加密货币等数据集**
+- **极客版（Geek）**：已上线，本地 MCP 服务把数据、训练、预测与回测接入 Claude Code / Codex / WorkBuddy / DeepSeek Harness 等 AI Agent
 - 中文 / English 双语
 
 ## 支持的数据类型
 
 | 类型 | 说明                                                            |
-| --- |---------------------------------------------------------------|
-| 彩票 / 号码集合 | 内置 12 种彩票玩法，也支持自定义上传数据                                        |
+| -- |---------------------------------------------------------------|
+| 彩票 | 内置 42 种彩票玩法（覆盖中国、美国、欧洲、日本、澳洲、加拿大、韩国等），也支持自定义上传数据 |
 | 足球 | 比赛结果 / 比分预测，基于球队近期序列预测                                        |
+| 篮球 | NBA 胜负 / 让分 / 大小分预测，区分常规赛与季后赛，支持未来赛程预测 |
 | 股票 | A 股与美股行情，支持 OHLCV、市场基准因子、特征重要性与滚动评估                           |
 | 加密货币 | Binance Vision USDT 现货交易对为主、Yahoo Finance 回退；支持资金费率、恐惧贪婪等可选特征 |
 | 通用时间序列 | 单变量 / 多变量数值序列，支持回归或方向预测、多步预测、目标通道选择                           |
@@ -212,15 +214,23 @@ JSON 示例：
 
 模型 ID 统一格式：`数据源-模型-窗口长度-时间`。
 
-## 极客版 · 本地 MCP 服务（即将开放）
+## 极客版 · 本地 MCP 服务（已上线）
 
-**极客版（Geek）** 正在开发中，未来将提供可下载的 **本地 MCP（Model Context Protocol）服务**，让 Claude Desktop、WorkBuddy、Codex、DeepSeek Harness 等支持 MCP 的 Agent 直接调用 AI-Spinach Lab 的数据、训练、预测与回测能力。
+**极客版（Geek）** 已上线，提供可下载的 **本地 MCP（Model Context Protocol）服务**，让 Claude Code、Codex、WorkBuddy、DeepSeek Harness 等支持 MCP 的 Agent 直接调用 AI-Spinach Lab 的数据、训练、预测与回测能力。
 
 - 本地运行，数据不出本地
-- 自定义序列长度、窗口、轮次、模型结构与采样策略
-- 把重复的分析流程交给 Agent 自动完成
+- 支持全球 42 种彩票数据集、足球联赛、NBA 篮球、股票、加密货币以及本地自定义数据集
+- 异步训练任务（`geek_train` → `geek_job`）、预测与回测；支持 LSTM / Transformer
+- 提供 `geek_status`、`geek_data`、`geek_train`、`geek_job`、`geek_predict`、`geek_backtest`、`geek_models` 工具
+- 在用户中心 → Geek 开通并生成 API Key；可直接复制「给 Agent 的安装指令」，让 Agent 读取 `/geek/install` 完成本地 MCP 配置
 
-极客版为独立订阅，具体功能、安装方式与接入文档将在正式开放后公布，欢迎 Star / Watch 本仓库获取更新。
+安装验证：
+
+```bash
+npx -y @ai-spinachlab/geek-mcp --prepare
+```
+
+极客版为独立订阅，详见站内 [极客版 MCP 使用指南](https://www.ai-spinachlab.com/docs/geek) 与机器可读安装说明 `https://www.ai-spinachlab.com/geek/install?format=json`。
 
 了解项目动态：[www.ai-spinachlab.com](https://www.ai-spinachlab.com)
 
@@ -271,7 +281,10 @@ JSON 示例：
 彩票仓库数据会定期更新，下载最新 zip 即可；站内专业版及股票 / 加密货币数据会使用最新数据。
 
 **极客版 / MCP 是什么？**
-极客版是正在开发的独立订阅，未来将提供本地 MCP 服务，让本地 AI Agent 调用数据、训练、预测与回测能力。目前尚未开放，具体安装与接入方式将在上线后公布。
+极客版是独立订阅，提供本地 MCP 服务，让本地 AI Agent 调用数据、训练、预测与回测能力。在用户中心 → Geek 开通后生成 API Key，按站内安装指令接入即可。
+
+**极客版安装很久 / 一直卡住怎么办？**
+首次安装需要从 GitHub Release 下载本地核心（完整版约 200~330MB），网络慢时可能超过 30 分钟，中断会重下。可检查 `~/.geek/bin/*.part` 是否增长，换网络/代理后删除 `.part` 重试 `npx -y @ai-spinachlab/geek-mcp --prepare`；只验证接入可先设 `GEEK_LITE=1`；也可以手动下载对应平台二进制并用 `GEEK_CORE_BIN` 指定路径。
 
 ## 声明
 

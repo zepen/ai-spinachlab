@@ -117,9 +117,9 @@ unzip ssq.zip -d ssq
 
 数据会持续更新，随时回来下载最新版本即可。
 
-### 3. 极客版本地 MCP（即将开放）
+### 3. 极客版本地 MCP（已上线）
 
-极客版正在开发中，未来将提供本地 MCP 服务，使这些数据集可以直接接入 AI Agent。具体接入方式将在开放后公布，详见[主 README](../README.md)。
+极客版已上线，提供本地 MCP 服务，使站内数据集可以直接接入 Claude Code / Codex / WorkBuddy / DeepSeek Harness 等 AI Agent。在用户中心 → Geek 开通并生成 API Key 后，按站内安装指令配置即可；详见[主 README](../README.md) 与 [极客版 MCP 使用指南](https://www.ai-spinachlab.com/docs/geek)。
 
 ## 数据来源
 

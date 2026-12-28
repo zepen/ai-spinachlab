@@ -34,6 +34,7 @@ It is built for any data that changes over time or order:
 - Stock market data
 - Cryptocurrency
 - Football matches
+- Basketball (NBA) games
 - Generic univariate / multivariate time series
 - Custom CSV / JSON datasets
 
@@ -44,16 +45,17 @@ Live product: [**www.ai-spinachlab.com**](https://www.ai-spinachlab.com)
 - Visual evaluation: loss curves, error metrics, probability distributions, and backtest reports
 - Regression, direction prediction, multi-step forecasting, and number / price prediction
 - Upload custom CSV / JSON datasets with automatic data-structure detection
-- **Pro includes built-in lottery / stock / crypto datasets**
-- **Geek (coming soon)**: a future local MCP service that connects data, training, prediction, and backtests to your AI Agent
+- **Pro includes built-in global lottery, stock, crypto and other datasets**
+- **Geek (launched)**: a local MCP service that connects data, training, prediction, and backtests to AI agents like Claude Code / Codex / WorkBuddy / DeepSeek Harness
 - Chinese / English bilingual interface
 
 ## Supported Dataset Types
 
 | Type | Description |
 | --- | --- |
-| Lottery / number sets | 12 built-in lottery games, also supports custom data upload |
+| Lottery | 42 built-in lottery games (China, US, Europe, Japan, Australia, Canada, Korea and more), plus custom data upload |
 | Football | Match result / score prediction based on recent team sequences |
+| Basketball | NBA moneyline / spread / total prediction with regular season vs postseason split and future fixture prediction |
 | Stocks | A-share and US market data with OHLCV, market benchmark factors, feature importance, and rolling evaluation |
 | Crypto | Binance Vision USDT spot pairs with Yahoo Finance fallback; optional funding-rate and Fear & Greed features |
 | Generic time series | Univariate / multivariate numeric series with regression or direction targets, multi-step forecasting, and target channel selection |
@@ -212,15 +214,23 @@ For complete field formats and examples, see [Dataset Details](./datasets/README
 
 Model IDs use the format: `DATASET-MODEL-WINDOW-TIME`.
 
-## Geek — Local MCP Service (Coming Soon)
+## Geek — Local MCP Service (Launched)
 
-**Geek** is currently under development. It will provide a downloadable **local MCP (Model Context Protocol) service**, allowing MCP-capable Agents such as Claude Desktop, WorkBuddy, Codex, and DeepSeek Harness to call AI-Spinach Lab's data, training, prediction, and backtest capabilities directly.
+**Geek** is now available as a **local MCP (Model Context Protocol) service**, allowing MCP-capable agents such as Claude Code, Codex, WorkBuddy, and DeepSeek Harness to call AI-Spinach Lab's data, training, prediction, and backtest capabilities directly.
 
 - Runs locally, with data staying on your machine
-- Customize sequence length, window, epochs, model structure, and sampling strategy
-- Hand repetitive analysis pipelines to your Agent
+- Supports 42 global lottery datasets, football leagues, NBA basketball, stocks, crypto, and local custom datasets
+- Async training jobs (`geek_train` → `geek_job`), prediction, and backtest; LSTM / Transformer supported
+- Exposes `geek_status`, `geek_data`, `geek_train`, `geek_job`, `geek_predict`, `geek_backtest`, and `geek_models`
+- Activate Geek and create an API key in the user center → Geek; copy the generated install prompt to let an agent read `/geek/install` and configure the local MCP automatically
 
-Geek will be a separate subscription. Detailed features, installation steps, and integration documentation will be announced when it launches. Star / Watch this repository for updates.
+Install verification:
+
+```bash
+npx -y @ai-spinachlab/geek-mcp --prepare
+```
+
+Geek is a separate subscription. See the [Geek MCP guide](https://www.ai-spinachlab.com/docs/geek) and the machine-readable install instructions at `https://www.ai-spinachlab.com/geek/install?format=json`.
 
 Learn more: [www.ai-spinachlab.com](https://www.ai-spinachlab.com)
 
@@ -271,7 +281,10 @@ Some features require check-in unlocks or Pro. On Free, each of stocks and crypt
 Lottery repository datasets are updated regularly; download the latest zip when needed. Pro built-in datasets and stock / crypto data use the latest data on the site.
 
 **What is Geek / MCP?**  
-Geek is an upcoming separate subscription that will provide a local MCP service for local AI Agents to call data, training, prediction, and backtest capabilities. It is not available yet; installation and integration details will be announced at launch.
+Geek is a separate subscription providing a local MCP service that lets local AI agents call data, training, prediction, and backtest capabilities. Activate it in User Center → Geek, create an API key, and use the generated install prompt to connect.
+
+**Why is Geek installation taking a very long time or stuck?**  
+The first install downloads the local core binary from GitHub Releases (roughly 200-330MB for the full build). Slow networks can make this exceed 30 minutes, and interrupted downloads restart from scratch. Check whether `~/.geek/bin/*.part` is growing; switch networks/proxies, delete `.part`, and retry `npx -y @ai-spinachlab/geek-mcp --prepare`. Use `GEEK_LITE=1` to verify connectivity first, or download the platform binary manually and set `GEEK_CORE_BIN`.
 
 ## Disclaimer
 
